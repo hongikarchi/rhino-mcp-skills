@@ -1,0 +1,8 @@
+# Rhino working files (large .3dm, backups)
+work/
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
